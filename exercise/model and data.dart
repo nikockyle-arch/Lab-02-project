@@ -403,7 +403,7 @@ class CatalogPage extends StatelessWidget {
   }
 }
 
-// TASK 4: PRODUCT DETAIL SCREEN
+// PART 6: Product detail page
 
 class ProductDetailPage extends StatelessWidget {
   final Product product;
